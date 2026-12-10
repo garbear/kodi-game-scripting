@@ -109,37 +109,6 @@ jobs:
         dpkg -s llvm-dev || sudo apt install -y llvm-dev
         dpkg -s zlib1g-dev || sudo apt install -y zlib1g-dev
       addons:
-        - yabause
-        - yabasanshiro
-        - xrick
-        - xmil
-        - virtualjaguar
-        - vice_xvic
-        - vice_xscpu64
-        - vice_xplus4
-        - vice_xpet
-        - vice_xcbm5x0
-        - vice_xcbm2
-        - vice_x64sc
-        - vice_x64dtv
-        - vice_x64
-        - vice_x128
-        - vemulator
-        - vecx
-        - vbam
-        - vba-next
-        - uzem
-        #- uae4arm # Doesn't run on x86_64
-        - uae2021
-        - uae
-        - tyrquake
-        - thepowdertoy
-        - theodore
-        - tgbdual
-        - swanstation
-        - supafaust
-        - stella2023
-        - stella2014
         - stella
         - snes9x2010
         - snes9x2002
