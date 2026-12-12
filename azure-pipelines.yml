@@ -109,39 +109,6 @@ jobs:
         dpkg -s llvm-dev || sudo apt install -y llvm-dev
         dpkg -s zlib1g-dev || sudo apt install -y zlib1g-dev
       addons:
-        - nestopia
-        - neocd
-        - mupen64plus-nx
-        - mu
-        - mrboom
-        #- moonlight # Disabled, currently broken
-        - minivmac
-        - mgba
-        - meteor
-        - mesen-s
-        - mesen
-        - meowpc98
-        - melonds
-        - mame2010
-        - mame2003_plus
-        - mame2003_midway
-        - mame2003
-        - mame2000
-        #- mame # Insanely huge and long running (hours and 50GB on a fast machine)
-        - lutro
-        - lrps2
-        - jumpnbump
-        - hatari
-        - handy
-        - gw
-        - gpsp
-        - gong
-        - gme
-        - genplus-wide
-        - genplus
-        - gearsystem
-        - gearcoleco
-        - gearboy
         - gambatte
         - galaxy
         - fuse
