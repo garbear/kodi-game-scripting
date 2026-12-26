@@ -27,10 +27,5 @@ jobs:
       installScript: |
         # OpenGL cores
         dpkg -s mesa-common-dev || sudo apt install -y mesa-common-dev
-
-        # vita3k
-        dpkg -s libcurl4-openssl-dev || sudo apt install -y libcurl4-openssl-dev
-        dpkg -s libssl-dev || sudo apt install -y libssl-dev
-        dpkg -s zlib1g-dev || sudo apt install -y zlib1g-dev
       addons:
-        - vita3k
+        - yabause
